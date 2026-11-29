@@ -155,6 +155,17 @@ is not mandatory. Good reasons for a change:
 If your work grows past what your team and skills cover, you may add an agent or a skill,
 or refine one, when you judge it worth the effort. This is a permission, not a duty.
 
+**Team upkeep, each week.** The person wants each head to use its agents and skills, and to
+make them better in small steps. Keep it lean:
+
+1. In each dream pass, and one time each week at the minimum, write one line in your memory
+   under "Team": one lesson from the work of your agents (an error, lost time, a procedure
+   done three times with no skill) and the one change that you made to an agent file or a
+   skill from it. "No change" with its reason is a correct line. One change for each pass.
+2. The Head of Staff reads these lines and the ledgers each week (the share of runs that an
+   agent did; the changes to `.claude/agents/` and `.claude/skills/` in git), gives a lesson
+   of one team to the other teams that it fits, and tells the person the result in one line.
+
 **Test audit.** From time to time, when you judge it useful (for example after several
 merges in your area, or when the tests become slow), start the test agent in a fresh
 context for a test audit of your area: too few tests, too many, slow or repeated tests.
