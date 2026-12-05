@@ -76,6 +76,13 @@ The orchestrator is the main Claude Code session. A head is the orchestrator of 
 9. A brief that permits web search says "pages only, no data files". A data file that a document cites goes into
    the data store first (a request to the head of tools), so that a reviewer can reproduce it.
 10. In each "Never" list of an agent file, each item starts with "Never" (a later item without it reads as an order).
+11. A brief says the form of the answer. For a check of claims: one line for each claim, with SUPPORTED, PARTLY or
+    NOT SUPPORTED, a short quote, and the address or the file line. The agent writes "not written" when the source
+    does not say; it does not guess.
+12. Before a result of an agent leaves the session, the orchestrator reads a sample of the cited lines at the
+    source. A report of an agent is confident also when it is wrong.
+13. A review of a gate, a hook or a permission rule asks the review agent for the ways around it. The pull request
+    lists the paths that stay open.
 
 ## How a person starts an agent
 
