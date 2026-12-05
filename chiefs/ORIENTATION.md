@@ -162,6 +162,8 @@ make them better in small steps. Keep it lean:
    under "Team": one lesson from the work of your agents (an error, lost time, a procedure
    done three times with no skill) and the one change that you made to an agent file or a
    skill from it. "No change" with its reason is a correct line. One change for each pass.
+   The line names the error that the change must prevent. In the next pass, add one word to
+   the old line: "held" or "came back".
 2. The Head of Staff reads these lines and the ledgers each week (the share of runs that an
    agent did; the changes to `.claude/agents/` and `.claude/skills/` in git), gives a lesson
    of one team to the other teams that it fits, and tells the person the result in one line.
@@ -181,13 +183,18 @@ skills and your queue. It is not a gate. A change to the area of a different hea
 Rules for a change:
 
 1. Keep the files lean: an agent file has about 40 lines, one purpose and 5 checks or
-   fewer. Change a line before you add a line.
+   fewer. Change a line before you add a line. When a sixth check is necessary, join two
+   checks, or move a procedure into a skill.
 2. A skill that the teams of other heads use: tell those heads before you change its
-   procedure. A new agent or a new skill: update `docs/TEAMS.md` in the same pull request.
+   procedure. A new agent: add its row to `docs/TEAMS.md`. A new skill: add its row to the
+   table below. Do it in the same pull request.
 3. Do not make a check weaker to pass work. A change to `docs/QUALITY-STANDARDS.md` or to
    a QA agent file belongs to the Head of Quality and Risk, and a change of a gate needs
    the person.
 4. Write one line in your memory: what you changed and why.
+5. If an error came back after you added an instruction, do not add one more: make a
+   specialist agent ("hire") or a skill. Run it one time on the case that failed before the
+   team uses it. Remove an agent or a skill that no run used in four weeks.
 
 | Skill | Head that keeps it |
 |---|---|

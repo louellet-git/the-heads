@@ -17,6 +17,16 @@ It has the rules for how a head makes them.
 | One file for each trap | `docs/traps/README.md` |
 | The rules of the project for each agent | `CLAUDE.template.md` |
 
+## The short way: start with a Head of Staff
+
+1. Open one cloud session of Claude Code on the strongest model that you have. Add two
+   repos to it: this repo and the repo of your project.
+2. The first message is: "You are <PREFIX>-<tag> - Head of Staff. Read the README of
+   the-heads. Then set up my project with it."
+3. Tell it the areas of your project. It does steps 1 to 5 of the set-up below in one pull
+   request. On your word, it starts one session for each head.
+4. After that, you talk to the Head of Staff, and it talks to the heads.
+
 ## Set-up for a new project
 
 1. Copy the files of this repo (not `.git`) into the root of the project.
@@ -43,7 +53,10 @@ It has the rules for how a head makes them.
 
 ## Standing choices of the owner (defaults)
 
-- Agent files give the Sonnet model; a head can choose a different model for one run.
+- Agent files give the Sonnet model; a head can choose a different model for one run. A
+  head runs on a strong model, and the Head of Staff on the strongest one.
+- The system is made for a personal plan with a weekly limit. On billing for each token, a
+  long head session costs much (`chiefs/ORIENTATION.md`, section 8).
 - Questions for the person are yes/no tickets, asked as a clickable question with a push
   (`chiefs/ORIENTATION.md`, section 5).
 - Documents use ASD-STE100 Simplified Technical English, to about 85%.
