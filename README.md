@@ -16,6 +16,7 @@ It has the rules for how a head makes them.
 | One file for each ticket, one queue for each head | `PLANNING/board/README.md` |
 | One file for each trap | `docs/traps/README.md` |
 | The rules of the project for each agent | `CLAUDE.template.md` |
+| A lean hook for each compaction: what the summary keeps, and four steps after it | `.claude/settings.json`, `.claude/hooks/` |
 
 ## The short way: start with a Head of Staff
 
@@ -29,7 +30,8 @@ It has the rules for how a head makes them.
 
 ## Set-up for a new project
 
-1. Copy the files of this repo (not `.git`) into the root of the project.
+1. Copy the files of this repo (not `.git`) into the root of the project. If the project
+   has a `.claude/settings.json`, add the `hooks` part of this repo to it; do not replace it.
 2. Rename `CLAUDE.template.md` to `CLAUDE.md`. Fill each `<...>` placeholder.
 3. In `chiefs/ORIENTATION.md`, choose `<PREFIX>` and fill the table of heads (section 1)
    and the table of owned files (section 2).

@@ -354,8 +354,13 @@ the memory of each head is for. You decide what is important and how to arrange 
 6. Commit and push your memory with your work.
 7. Do the dream pass BEFORE a compaction: when your context use is above about 75% of the
    compaction threshold (`get_session`), and when the person says "dream" or "clean up
-   memory". After a compaction, only read the dashboard and correct what the summary
-   disagrees with (`chiefs/MEMORY-HOWTO.md`, section 4). In the pass, or at any
+   memory". After each compaction (automatic or asked for), do four short steps before
+   other work: (a) read the dashboard and correct what the summary disagrees with; (b) if
+   the dream pass was not done before this compaction, do it now from the transcript file
+   that the summary names; (c) write the team line of section 3; (d) bring your tickets on
+   the board up to date (the Head of Staff also the epics page). The compaction hook prints
+   these steps (`chiefs/MEMORY-HOWTO.md`, section 4); the rule holds also when the hook
+   text does not come. In the pass, or at any
    other time, you can make the agents of your team a little better in the way that helps
    your goal (section 3). This is not mandatory.
 8. Add the token ledger row of each run to your own `ledger.md`, not to a shared ledger.
